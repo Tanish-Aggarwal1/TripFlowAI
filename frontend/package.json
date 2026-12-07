@@ -31,7 +31,7 @@
     "@capacitor/core": "8.6.3",
     "@capacitor/haptics": "8.0.2",
     "@capacitor/keyboard": "8.0.6",
-    "@capacitor/status-bar": "8.0.4",
+    "@capacitor/status-bar": "9.0.2",
     "@ionic/angular": "^9.0.0",
     "ionicons": "^8.1.1",
     "mapbox-gl": "^3.36.0",
